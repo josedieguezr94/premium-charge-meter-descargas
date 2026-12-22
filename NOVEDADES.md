@@ -1,3 +1,17 @@
+## Premium Charge Meter 0.9.1 · Identidad visual
+
+El nuevo ícono combina la C de Charge Meter, una escala de medición y un rayo. También se actualizan el ícono de las notificaciones y la versión monocromática para lanzadores compatibles.
+
+Conserva el identificador, la firma y la base de datos de la beta 0.9.0. Para actualizar, termina la medición, desactiva el registro continuo si lo usas e instala **Premium-Charge-Meter-0.9.1.apk** sobre la versión anterior. Vuelve a activar el seguimiento si lo necesitas.
+
+[Instrucciones y privacidad](https://github.com/josedieguezr94/premium-charge-meter-descargas/blob/main/README.md)
+
+**SHA-256 del APK** · §89641af39ce21537860c6b8d55fa8daae31c483324ba2199830f24ce1370d7ac§
+
+**SHA-256 del certificado** · §7ca54cea646e289747f12d557db1fa27f13aa1e371cf97be4311039bf1a2db87§
+
+---
+
 ## Premium Charge Meter 0.9.0 · Primera beta pública
 
 **Android 8.0 o posterior · Español · Gratis y sin anuncios**

@@ -1,10 +1,12 @@
+<img src="icono.png" alt="Premium Charge Meter" width="112" height="112">
+
 # Premium Charge Meter
 
-**Beta 0.9.0 para Android · Gratis, sin anuncios y sin cuenta**
+**Beta 0.9.1 para Android · Gratis, sin anuncios y sin cuenta**
 
 Compara tus cargadores y cables en el mismo teléfono. Consulta la corriente y la potencia neta que recibe la batería, registra las cargas y revisa cómo cambia el ritmo a medida que sube el porcentaje.
 
-[**Descargar el APK firmado de la beta 0.9.0**](https://github.com/josedieguezr94/premium-charge-meter-descargas/releases/download/v0.9.0/Premium-Charge-Meter-0.9.0.apk) · [Ver la publicación](https://github.com/josedieguezr94/premium-charge-meter-descargas/releases/tag/v0.9.0) · [Comprobar integridad](https://github.com/josedieguezr94/premium-charge-meter-descargas/releases/download/v0.9.0/Premium-Charge-Meter-0.9.0.apk.sha256)
+[**Descargar el APK firmado de la beta 0.9.1**](https://github.com/josedieguezr94/premium-charge-meter-descargas/releases/download/v0.9.1/Premium-Charge-Meter-0.9.1.apk) · [Ver la publicación](https://github.com/josedieguezr94/premium-charge-meter-descargas/releases/tag/v0.9.1) · [Comprobar integridad](https://github.com/josedieguezr94/premium-charge-meter-descargas/releases/download/v0.9.1/Premium-Charge-Meter-0.9.1.apk.sha256)
 
 ## Instalar o actualizar
 
@@ -43,8 +45,8 @@ Los archivos JSON y CSV que exportes se guardan sin cifrar en el destino que eli
 ## Identificación de la descarga
 
 - Aplicación · `cl.josedieguez.premiumchargemeter`
-- Versión · 0.9.0, código 9
+- Versión · 0.9.1, código 10
 - Certificado de firma SHA-256 · `7ca54cea646e289747f12d557db1fa27f13aa1e371cf97be4311039bf1a2db87`
-- APK SHA-256 · `61014683f0d488d16fa1509a7373adea653535ed03b5719fd0061a3697c8c841`
+- APK SHA-256 · `89641af39ce21537860c6b8d55fa8daae31c483324ba2199830f24ce1370d7ac`
 
 Este repositorio contiene las instrucciones y distribuye las versiones oficiales de la aplicación. Los archivos automáticos «Source code» de GitHub contienen la documentación del repositorio. Para instalar utiliza el APK.
